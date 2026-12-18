@@ -6,7 +6,15 @@
 
 #
 
-Me chamo João Victor, tenho 14 anos e moro no Rio de Janeiro - RJ. Atualmente Curso Informatica, Desenvolvimento de Sistemas e Programação. Sou apaixonado por tecnologia, curioso sobre Hardware e Liguagens
+### 👋 About Me
+
+Hi! I'm João Victor, a 14-year-old technology enthusiast from Rio de Janeiro, Brazil. 🇧🇷
+
+🎓 Currently studying IT, Systems Development, and Programming.
+
+💻 Passionate about technology, hardware, software development, and programming languages.
+
+🚀 Always curious, exploring new technologies, and turning ideas into projects.
  
 #
 
