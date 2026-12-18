@@ -4,6 +4,14 @@
   </a>
 </div>
 
+<div align="center">
+
+  [![Profile Views](https://komarev.com/ghpvc/?username=V1ctorAraujo&label=Profile%20Views&color=orange&style=for-the-badge)](https://github.com/V1ctorAraujo)
+  [![GitHub followers](https://img.shields.io/github/followers/V1ctorAraujo?label=Followers&style=for-the-badge&logo=github&color=181717)](https://github.com/V1ctorAraujo?tab=followers)
+  [![GitHub stars](https://img.shields.io/github/stars/V1ctorAraujo?label=Total%20Stars&style=for-the-badge&logo=github&color=f5c842)](https://github.com/V1ctorAraujo)
+
+</div>
+
 #
 
 ### 👋 About Me
@@ -55,6 +63,14 @@ Hi! I'm João Victor, a 14-year-old technology enthusiast from Rio de Janeiro, B
 
 <img
     align="left"
+    alt="Typescript"
+    title="Typescript"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
+/>
+<img
+    align="left"
     alt="Github"
     title="GitHub"
     width="30px"
@@ -78,15 +94,6 @@ Hi! I'm João Victor, a 14-year-old technology enthusiast from Rio de Janeiro, B
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-
-<img
-    align="left"
-    alt="Typescript"
-    title="Typescript"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
 />
 <img
     align="left"
