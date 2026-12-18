@@ -14,7 +14,7 @@ Me chamo João Victor, tenho 14 anos e moro no Rio de Janeiro - RJ. Atualmente C
 
 <h3 align="left">Connect with me!</h3>
 
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](gmail:laitetv445@gmail.com)
+[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](laitetv445@gmail.com)
 [![Discord](https://img.shields.io/badge/-Discord-000?style=for-the-badge&logo=discord&logoColor=FF00F6&color:FFF)](https://discord.com/users/843988483600547880)
 
 
